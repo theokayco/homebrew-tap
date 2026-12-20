@@ -2,28 +2,28 @@
 class Privatize < Formula
   desc "Name the companies your devices talk to, from DNS logs and code, offline"
   homepage "https://developer.privatize.net/docs/cli"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/theokayco/privatize/releases/download/v1.0.0/privatize_1.0.0_darwin_arm64.tar.gz"
-      sha256 "1faacffbbd4ee57d8d1b46a72e9d7046e6fbb2fdbc9d952dd5ba5236a5cf71b3"
+      url "https://github.com/theokayco/privatize/releases/download/v1.0.1/privatize_1.0.1_darwin_arm64.tar.gz"
+      sha256 "4abab637940889dd73f2b9ad06e4637808b1d32112c1a33092198ac32765508e"
     end
     on_intel do
-      url "https://github.com/theokayco/privatize/releases/download/v1.0.0/privatize_1.0.0_darwin_amd64.tar.gz"
-      sha256 "05403a41ba3aceab3e5f163bf20d9345955bae55072389e4a7c583625a633b96"
+      url "https://github.com/theokayco/privatize/releases/download/v1.0.1/privatize_1.0.1_darwin_amd64.tar.gz"
+      sha256 "33e970b02c61f7e70137ac54efea4bec4674a33fa1665b996633dbf31274b51c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/theokayco/privatize/releases/download/v1.0.0/privatize_1.0.0_linux_arm64.tar.gz"
-      sha256 "813e3e9dffefb7d1973fc5b9c2e9e02dd146f3d39a514f780d56e208895a25da"
+      url "https://github.com/theokayco/privatize/releases/download/v1.0.1/privatize_1.0.1_linux_arm64.tar.gz"
+      sha256 "17eb628d42e647108b62810c0951e1af32aecca820ecf667932713c2f5fbb885"
     end
     on_intel do
-      url "https://github.com/theokayco/privatize/releases/download/v1.0.0/privatize_1.0.0_linux_amd64.tar.gz"
-      sha256 "92fa5b1ed722c5414b616358dabaaf8577a0147834744b08278cf3cb107f85e7"
+      url "https://github.com/theokayco/privatize/releases/download/v1.0.1/privatize_1.0.1_linux_amd64.tar.gz"
+      sha256 "97673bd4684e60a867879d62ddf3048c3ca8c61e8e3458a62ef185ae011666e8"
     end
   end
 
@@ -32,7 +32,7 @@ class Privatize < Formula
   end
 
   test do
-    assert_match "privatize 1.0.0", shell_output("#{bin}/privatize version")
+    assert_match "privatize #{version}", shell_output("#{bin}/privatize version")
     assert_match "Meta", shell_output("#{bin}/privatize who graph.facebook.com")
   end
 end
