@@ -2,7 +2,6 @@
 class Privatize < Formula
   desc "Name the companies your devices talk to, from DNS logs and code, offline"
   homepage "https://developer.privatize.net/docs/cli"
-  version "1.0.1"
   license "MIT"
 
   on_macos do
