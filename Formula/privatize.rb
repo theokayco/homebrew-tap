@@ -1,6 +1,6 @@
 # Privatize CLI: name the companies your house talks to. https://developer.privatize.net/docs/cli
 class Privatize < Formula
-  desc "Name the companies your devices talk to, from DNS logs and code, offline"
+  desc "See and block the data collectors your computer connects to"
   homepage "https://developer.privatize.net/docs/cli"
   license "MIT"
 
