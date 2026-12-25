@@ -6,23 +6,23 @@ class Privatize < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/theokayco/privatize/releases/download/v1.7.1/privatize_1.7.1_darwin_arm64.tar.gz"
-      sha256 "e2de43cee1c3922fc91c61d091275ab4e37f97c2e9ca99d386109ee81f544540"
+      url "https://github.com/theokayco/privatize/releases/download/v1.8.0/privatize_1.8.0_darwin_arm64.tar.gz"
+      sha256 "a59ca89d9f33673f8a3ecfd563b7b85cc053a122364701fd1d8f9b977b75f0cc"
     end
     on_intel do
-      url "https://github.com/theokayco/privatize/releases/download/v1.7.1/privatize_1.7.1_darwin_amd64.tar.gz"
-      sha256 "3ae8c31c55fc82ab912b1cd525f2ca1027783d4c2f4ff1e94f4523a8be7fb6f1"
+      url "https://github.com/theokayco/privatize/releases/download/v1.8.0/privatize_1.8.0_darwin_amd64.tar.gz"
+      sha256 "ffe566acfe47234d0e7487ff3a27dc722caccf2ec6115ea03a0d998ca995da54"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/theokayco/privatize/releases/download/v1.7.1/privatize_1.7.1_linux_arm64.tar.gz"
-      sha256 "c84e0ac4567c1945de4f788b3f5f92768db9f420ab267311308815197674559f"
+      url "https://github.com/theokayco/privatize/releases/download/v1.8.0/privatize_1.8.0_linux_arm64.tar.gz"
+      sha256 "8dc0249e13486fc35e52350746de925e9bd19718123aaf380ba21e21d395ca54"
     end
     on_intel do
-      url "https://github.com/theokayco/privatize/releases/download/v1.7.1/privatize_1.7.1_linux_amd64.tar.gz"
-      sha256 "d7f8b6b15375b2893a779ca570cefe087a37591394679f24157d584d37a219e9"
+      url "https://github.com/theokayco/privatize/releases/download/v1.8.0/privatize_1.8.0_linux_amd64.tar.gz"
+      sha256 "dafc3f51cc301bfc5f388aee7db7fb64de2dfe859db854454495e086e31db42b"
     end
   end
 
