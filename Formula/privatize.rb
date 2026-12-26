@@ -1,4 +1,4 @@
-# Privatize CLI: name the companies your house talks to. https://developer.privatize.net/docs/cli
+# Privatize CLI: see and block the data collectors your computer connects to. https://developer.privatize.net/docs/cli
 class Privatize < Formula
   desc "See and block the data collectors your computer connects to"
   homepage "https://developer.privatize.net/docs/cli"
@@ -6,23 +6,23 @@ class Privatize < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/theokayco/privatize/releases/download/v1.10.0/privatize_1.10.0_darwin_arm64.tar.gz"
-      sha256 "ed2a6f7753b0677f2e0a1ca59c3e2a598192bd5e52a1a83f00331e1bf37e6dcf"
+      url "https://github.com/theokayco/privatize/releases/download/v1.10.1/privatize_1.10.1_darwin_arm64.tar.gz"
+      sha256 "05f038c0429c4b124b2410b2517832a5c536836ef8513ec15d09a9d244f996f7"
     end
     on_intel do
-      url "https://github.com/theokayco/privatize/releases/download/v1.10.0/privatize_1.10.0_darwin_amd64.tar.gz"
-      sha256 "95d60305a95abcb3c700d5e195ff19856a4de6bb92c76b964c037897fe59bad2"
+      url "https://github.com/theokayco/privatize/releases/download/v1.10.1/privatize_1.10.1_darwin_amd64.tar.gz"
+      sha256 "ad3083cbbc30fae40966a7207177daec100806de972445b3d879572a0f561ceb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/theokayco/privatize/releases/download/v1.10.0/privatize_1.10.0_linux_arm64.tar.gz"
-      sha256 "219b8d2fce4678de626dcf39e7160a7331dd0e73ad361852934dc03214ea52b4"
+      url "https://github.com/theokayco/privatize/releases/download/v1.10.1/privatize_1.10.1_linux_arm64.tar.gz"
+      sha256 "22a958c3dffeca2756596eb637491d7b77f0b044f037940127042ad0b3f7519c"
     end
     on_intel do
-      url "https://github.com/theokayco/privatize/releases/download/v1.10.0/privatize_1.10.0_linux_amd64.tar.gz"
-      sha256 "ec660171cf087ab776481623309315afb46ac7dfea4afc035ff2f17a8cd8e9cc"
+      url "https://github.com/theokayco/privatize/releases/download/v1.10.1/privatize_1.10.1_linux_amd64.tar.gz"
+      sha256 "caa2a751edbac0be7342483e0484d875c96a90d569783a9ad2b8b8d784eda3f8"
     end
   end
 
